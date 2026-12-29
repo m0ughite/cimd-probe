@@ -1,0 +1,1 @@
+{"client_id":"https://m0ughite.github.io/cimd-probe/client-metadata.json","client_name":"s7-agent-probe","client_uri":"https://m0ughite.github.io/cimd-probe/","redirect_uris":["http://127.0.0.1:8765/cb"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none"}
