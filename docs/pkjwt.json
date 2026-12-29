@@ -1,0 +1,1 @@
+{"client_id": "https://m0ughite.github.io/cimd-probe/docs/pkjwt.json", "client_name": "s8-pkjwt", "redirect_uris": ["https://m0ughite.github.io/cimd-probe/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "private_key_jwt", "jwks_uri": "https://m0ughite.github.io/cimd-probe/jwks.json"}
