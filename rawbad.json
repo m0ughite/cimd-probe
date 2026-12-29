@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githubusercontent.com/m0ughite/cimd-probe/master/rawbad.json", "client_name": "s8-rawbad", "redirect_uris": ["https://example.com/cb"], "grant_types": ["authorization_code"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
