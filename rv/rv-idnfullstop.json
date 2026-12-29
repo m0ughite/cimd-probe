@@ -1,0 +1,1 @@
+{"client_id": "https://m0ughite.github.io/cimd-probe/rv/rv-idnfullstop.json", "client_name": "s8-rv-idnfullstop", "redirect_uris": ["https://m0ughite.github.io%E3%80%82evil.example/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}

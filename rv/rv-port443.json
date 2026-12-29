@@ -1,0 +1,1 @@
+{"client_id": "https://m0ughite.github.io/cimd-probe/rv/rv-port443.json", "client_name": "s8-rv-port443", "redirect_uris": ["https://m0ughite.github.io:443/cimd-probe/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
