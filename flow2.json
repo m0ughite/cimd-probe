@@ -1,0 +1,1 @@
+{"client_id":"https://m0ughite.github.io/cimd-probe/flow2.json","client_name":"s7-flow2-probe","client_uri":"https://m0ughite.github.io/cimd-probe/","redirect_uris":["https://m0ughite.github.io/cimd-probe/cb"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none"}
