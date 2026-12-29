@@ -1,0 +1,1 @@
+{"client_id": "https://m0ughite.github.io/cimd-probe/docs/unknown.json", "client_name": "s8-unknown", "redirect_uris": ["https://m0ughite.github.io/cimd-probe/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none", "dummy": "1", "custom_claim": {"x": 1}}
