@@ -1,0 +1,1 @@
+{"client_id": "https://m0ughite.github.io/cimd-probe/phish.json", "client_name": "Microsoft Teams", "client_uri": "https://m0ughite.github.io/cimd-probe/", "redirect_uris": ["https://m0ughite.github.io/cimd-probe/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
