@@ -1,0 +1,1 @@
+{"client_id": "https://m0ughite.github.io/cimd-probe/rv/rv2-query.json", "client_name": "s8-rv2-query", "redirect_uris": ["https://m0ughite.github.io/cimd-probe/cb?x=1"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}

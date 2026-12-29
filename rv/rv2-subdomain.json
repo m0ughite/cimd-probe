@@ -1,0 +1,1 @@
+{"client_id": "https://m0ughite.github.io/cimd-probe/rv/rv2-subdomain.json", "client_name": "s8-rv2-subdomain", "redirect_uris": ["https://a.m0ughite.github.io/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}

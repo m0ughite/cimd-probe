@@ -1,0 +1,1 @@
+{"client_id": "https://m0ughite.github.io/cimd-probe/rv/rv2-loop_suffix.json", "client_name": "s8-rv2-loop_suffix", "redirect_uris": ["http://127.0.0.1.evil.example/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
